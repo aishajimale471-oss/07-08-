@@ -1,0 +1,120 @@
+*{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container{
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        background-color:beige;
+    }
+
+    header, footer{
+        
+        background-color: pink;
+        color:rgb(254, 254, 254);
+        text-align: center;
+        
+    }
+
+    nav{
+        float: left;
+        width:150px;
+        padding:10px;
+        
+    }
+main{
+    margin-left: 160px;
+    padding: 10px;
+    background-color: rgb(231, 200, 175);
+    color: rgb(25, 26, 26);
+    font-size:medium;
+    border: 100px rgb(7, 7, 7)
+  }
+
+  a{
+    text-decoration: none;
+    color: rgb(10, 7, 206);
+    font-size: large;
+  }
+ul{
+list-style-type: none;
+}
+
+nav li{
+    display: inline;
+}
+
+a.link{color: brown;}
+
+a.visited{
+    color:beige
+}
+
+a.active{
+    color:pink
+}
+a.hover{
+    color:blueviolet
+}
+
+
+.team-container{
+    background-color:pink   ;
+    box-sizing: border-box;
+    
+        clear: both;
+    overflow: scroll;
+}
+
+
+img{
+    height: 209px;
+    width: 200px;
+    border-radius: 20px;
+
+
+
+}
+
+.P1, .p2, .P3, .P4, .P5, .P6, .P7{
+      clear: both;
+            height: 100px;
+            background-color:white;
+            padding: 10px;
+            margin: 20px;
+            overflow: scroll;
+            
+
+}
+nav ul li{
+display: inline-block;
+margin-right: 20px;
+}
+/* .footer{
+    display: inline-block;
+} */
+
+
+.ID{
+    text-align: center;
+}
+
+.footer{
+    background-color:#c12ed4;
+    color: white;
+    display: inline-block;  
+    border-radius: 20px;
+    padding: 5px;
+    font: italic;
+    margin: 40px;
+    text-align: right;
+
+    
+}
+.nav{
+    float: right;
+}
+form{
+    background-color: rgb(247, 212, 218);
+}
